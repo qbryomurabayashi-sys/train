@@ -1,0 +1,5 @@
+{
+  "name": "鉄道運行情報アラートシステム",
+  "description": "ODPT APIから運行情報を取得し、異常時にMicrosoft Graph API経由でOutlookメールを送信するシステム",
+  "requestFramePermissions": []
+}
